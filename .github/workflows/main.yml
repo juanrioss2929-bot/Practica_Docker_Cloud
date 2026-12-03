@@ -4,7 +4,8 @@ name: CI-CD Docker y Render
 on:
   push:
     branches:
-      - principal
+      - main
+      
   workflow_dispatch:
 
 jobs:
